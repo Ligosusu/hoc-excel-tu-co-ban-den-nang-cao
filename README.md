@@ -1,5 +1,7 @@
 # Học Excel từ cơ bản đến nâng cao
 
+> **English summary:** This repository is a practical Vietnamese-language Excel learning guide for office workers and small and medium-sized enterprises (SMEs). The existing lessons cover foundational tables, references, number/date formatting, sorting and filtering; common formulas and lookups; data cleaning and validation; and PivotTables and charts. The new advanced series adds structured tables and named ranges, dynamic array formulas, Power Query, advanced PivotTable analysis, input controls, audit and reconciliation, what-if analysis, dashboard design, error-proofing and refresh governance, and workbook performance. Each new chapter includes step-by-step guidance, illustrative Vietnamese SME scenarios, locale-aware formula notes, exercises with detailed answers, common pitfalls, and ready-to-use checklists.
+
 Tài liệu thực hành Excel cho công việc văn phòng, đi từ tổ chức dữ liệu đến hàm, làm sạch dữ liệu, PivotTable và biểu đồ. Mỗi bài có tình huống, dữ liệu mẫu, công thức hoặc thao tác cụ thể, kết quả mong đợi và lỗi cần tránh.
 
 > Công thức minh họa dùng tên hàm tiếng Anh và dấu phẩy. Tùy ngôn ngữ, thiết lập vùng và phiên bản Excel, máy bạn có thể cần tên hàm bản địa hoặc dấu chấm phẩy làm dấu phân cách đối số.
@@ -55,3 +57,16 @@ Tài liệu thực hành Excel cho công việc văn phòng, đi từ tổ chứ
 ## Phiên bản và an toàn dữ liệu
 
 XLOOKUP, FILTER, SORT, TEXTSPLIT, UNIQUE và TEXTBEFORE cần phiên bản Excel hỗ trợ mảng động. Tệp quan trọng nên lưu bản sao trước khi xóa trùng, chuyển đổi hoặc ghi đè dữ liệu.
+
+## Chuyên đề nâng cao
+
+- [23. Structured Tables và Named Ranges](docs/nang-cao/23-structured-tables-va-named-ranges.md) — Biến vùng dữ liệu và tham số thành đối tượng có tên, tự mở rộng và dễ bàn giao.
+- [24. Dynamic formulas và vùng spill](docs/nang-cao/24-dynamic-formulas-va-spill.md) — Lọc, sắp xếp, loại trùng bằng mảng động và kiểm soát lỗi spill.
+- [25. Power Query: nhập, chuẩn hóa và refresh](docs/nang-cao/25-power-query-nap-chuan-hoa-va-refresh.md) — Nối file, định kiểu, merge danh mục và kiểm soát làm mới dữ liệu.
+- [26. PivotTables nâng cao và mô hình dữ liệu](docs/nang-cao/26-pivottables-mo-hinh-du-lieu-va-kiem-soat.md) — Phân tích đa chiều, measure, slicer và đối chiếu tổng hợp.
+- [27. Data Validation nâng cao](docs/nang-cao/27-data-validation-kiem-soat-dau-vao.md) — Kiểm soát danh mục, ngày/số, dữ liệu dán và xử lý ngoại lệ.
+- [28. Audit và reconciliation](docs/nang-cao/28-audit-reconciliation-va-kiem-tra-dau-cuoi.md) — Kiểm tra đầy đủ, duy nhất, hợp lệ, chính xác và giải thích chênh lệch.
+- [29. What-if analysis](docs/nang-cao/29-what-if-analysis-goal-seek-data-tables.md) — Dùng Goal Seek, Scenario Manager, Data Tables và ghi rõ giả định.
+- [30. Dashboard cho SME](docs/nang-cao/30-dashboard-thiet-ke-kpi-va-ke-chuyen-du-lieu.md) — Chọn KPI, biểu đồ, bộ lọc và cách diễn giải có trách nhiệm.
+- [31. Error-proofing, refresh và governance](docs/nang-cao/31-error-proofing-refresh-va-governance.md) — Phân vai, kiểm soát refresh, log thay đổi và bàn giao workbook.
+- [32. Tối ưu hiệu năng workbook](docs/nang-cao/32-performance-workbook-toi-uu-va-chan-doan.md) — Đo, tìm nút thắt, cải thiện và kiểm thử hồi quy.
